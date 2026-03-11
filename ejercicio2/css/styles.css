@@ -1,0 +1,31 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+    margin:0;
+    padding:0;
+}
+ul{
+    list-style: none;
+    width:100%;
+    display:inline-block;
+    margin:auto;
+    text-align: center;
+    padding:0;
+}
+li{
+    margin:auto;
+}
+.l1{
+    background-color: black;
+    color:white;
+    padding:10px;
+}
+.l3{
+    background-color: #000000;
+    color:white;
+    padding:10px;
+}
+.l4{
+    background-color: white;
+    color:rgb(0, 0, 0);
+    padding:10px;
+}
