@@ -13,19 +13,23 @@ ul{
 }
 li{
     margin:auto;
+    padding:10px;
 }
 .l1{
     background-color: black;
     color:white;
-    padding:10px;
-}
-.l3{
-    background-color: #000000;
-    color:white;
-    padding:10px;
+
 }
 .l4{
     background-color: white;
     color:rgb(0, 0, 0);
-    padding:10px;
+
+}
+.l3{
+    background-color: #000000;
+    color:white;
+}
+.l4{
+    background-color: white;
+    color:rgb(0, 0, 0);
 }
