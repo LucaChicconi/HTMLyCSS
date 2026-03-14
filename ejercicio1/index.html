@@ -1,34 +1,126 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laboratorio 1</title>
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=MuseoModerno:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <h1>Mendoza</h1>
-    <h2>Destino seguro y abierto al turismo</h2>
-    <p><strong>Mendoza</strong> es una ciudad de la región de Cuyo en Argentina y
-    es el <strong>corazón de la zona vitivinícola argentina</strong>, famosa por
-    sus Malbecs y otros vinos tintos. Sus distintas bodegas
-    ofrecen degustaciones y visitas guiadas.</p>
-    <p>La ciudad tiene calles amplias y frondosas rodeadas de
-        edificios modernos y art déco, y con plazas más pequeñas
-        que rodean la Plaza Independencia, sitio del Museo
-        Municipal de Arte Moderno subterráneo, que exhibe <strong>arte
-        moderno y contemporáneo.
-    </strong>
-    </p>
-    <p><strong>Conocé Mendoza</strong></p>
-    <ul>
-        <li>¿Qué hacer?</li>
-        <li>¿Qué comer?</li>
-        <li>¿Dónde alojarse?</li>
-    </ul>
-    <h1 class="modo">#MODO</h1>
+    <header>
+
+        <nav>
+            <a href="#">wwwwapas</a> <!-- Logo -->
+            <ul>
+                <li class="nav-links">
+                    <a href="#">Inicio</a>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#contacto">Contacto</a>
+                </li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <h1>Somos <span>wwwwapas</span></h1>
+                <h3>Social media managers | creadoras de contenido</h3>
+                <div>
+                    Nos encargamos de construir, gestionar y administrar la comunidad
+                    online de tu marca, empresa o negocio <strong>¡Creamos relaciones estables y
+                        duraderas con tus clientes!</strong>
+                </div>
+            </div>
+                <div class="hero-img">
+                    <img src="src/img/foto.png" />
+                </div>
+            </div>
+        </section>
+        <section class = "info">
+        <aside>
+            <h2>¡Hola! Somos SOFI & JULIA,</h2>
+            las social media managers, las creadoras de contenido, las
+            copywriters, las generadoras de leads, las diseñadoras, las
+            estrategas en marketing digital, las potenciadoras de ventas,
+            el posicionamiento de tu marca <strong>¡Somos el complemento que
+                necesitás para hacer crecer tu marca! ¡Somos wwwapas!</strong>
+        </aside>
+        <aside>
+            <h2>Gestionamos tus redes sociales</h2>
+            La transformación digital no es solo para grandes compañías,
+            todas las empresas deben emprenderla cuanto antes y aquí
+            es donde podemos asistirte. Armamos estrategias a medida
+            para tu empresa, marca o producto <strong>¡Aumentá tu presencia
+                digital y generá nuevas ventas y contactos!</strong>
+        </aside>
+        </section>
+        <hr>
+        <section class = "servicios">
+            <div>
+                <img src="src/img/img-servicios.png" alt="servicios wwwwapas"></div>
+            <aside>
+            <h2>Servicios</h2>
+            <ol>
+                <li>Análisis de perfil (Benchmarking)</li>
+                <li>Revisión y activación de canales</li>
+                <li>Gestión, creación y diseño de contenido</li>
+                <li>Respuestas a mensajes y consultas</li>
+                <li>Segmentación de promociones...</li>
+                <li>Diagramamos un calendario...</li>
+                <li class = "empezamos">¡Empezamos a comunicar!</li>
+            </ol>
+            </aside>
+        </section>
+        <hr>
+        <section class = "contacto">
+            <div>
+            <p>¿Querés que nos contactemos con vos?</p>
+            <h3>Envianos tu consulta >></h3>
+            </div>
+            <div>
+            <form action="codigo.php" method = "post">
+                <label>Nombre <span>*</span></label>
+                <input type="text" required placeholder="Juan García">
+                <label>Email principal y de referencia <span>*</span></label>
+                <input type="email" placeholder="info@mimail.com" required>
+                <label >Mensaje <span>*</span></label>
+                <textarea required></textarea>
+                <div class="botones">
+                <button id="enviar">Enviar consulta</button>
+                <input type="reset" value="Borrar" id ="borrar">
+                </div>
+            </form>
+            </div>
+        </section>
+        <section>
+            <div>
+                <p>redes <br> wwwapas</p>
+            </div>
+            <div><a title="instagram educación it" href = "https://www.instagram.com/educacionit/" target="_blank">
+            
+            <img src="src/img/instagram-icon.png" alt="Instagram"></a>
+            </div>
+            
+            <div>
+                <img src="src/img/dribbble-icon.png" alt="dribble">
+            </div>
+            <div>
+                <img src="src/img/linkedin-icon.png" alt="linkedin">
+            </div>
+            <div>
+                <a title="facebook education" href="https://www.facebook.com/EducacionIT" target="_blank">
+                    <img src="src/img/facebook-icon.png" alt="facebook">  
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h1>wwwwapas</h1>
+        <a href="mailto: wwwwapas_sm@gmail.com">wwwwapas_sm@gmail.com</a>
+    </footer>
 </body>
+
 </html>
